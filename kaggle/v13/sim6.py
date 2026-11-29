@@ -70,7 +70,7 @@ for seed in range(args.seeds):
         'E board k500': [sorted_band[i * 500:(i + 1) * 500] for i in range(max(BUDGETS))],
     }
     out = {}
-    for name, blocks in list(plans.items()) + [('D adaptive', None), ('F board+reboost', 'F'), ('G board+halves', 'G')]:
+    for name, blocks in list(plans.items()) + [('D adaptive', None), ('F board+reboost', 'F'), ('G board+halves', 'G'), ('H board+flip', 'H')]:
         x, cur_s = start.copy(), round(s0, 5); used = np.zeros(len(y), bool)
         Rb, sb = list(R), list(s); queue, nxt, boosted = [], 0, set()
         for n in range(1, max(BUDGETS) + 1):
@@ -83,13 +83,17 @@ for seed in range(args.seeds):
             else:
                 b = blocks[n - 1]
             used[b] = True
-            t = x.copy(); t[b] += D; sc = round(P(t), 5)
+            sign = -1 if (isinstance(b, tuple)) else 1
+            if sign < 0: b = b[0]
+            t = x.copy(); t[b] += sign * D; sc = round(P(t), 5)
             Rb.append(t); sb.append(sc)
             if sc > cur_s:
                 x, cur_s = t, sc
                 key = (int(b[0]), len(b))
                 if blocks == 'F' and key not in boosted: boosted.add(key); queue.append(b)
                 if blocks == 'G' and len(b) >= 500: queue += [b[:len(b) // 2], b[len(b) // 2:]]
+            elif blocks == 'H' and sign > 0 and sc <= cur_s - 5e-5:   # raising clearly hurt: try lowering the block
+                queue.append((b,))
             if n in BUDGETS: out[f'{name} @{n}'] = (P(x) - s0, Q(x) - q0)
     print(seed, {k: (round(v[0] * 1e4, 2), round(v[1] * 1e4, 2)) for k, v in out.items() if k.endswith('@24')}, flush=True)
     for k, v in out.items(): summary.setdefault(k, []).append(v)
