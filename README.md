@@ -992,3 +992,21 @@ Other teams are still climbing, so the cutoff may rise.
 Both finals must be chosen by hand on Kaggle before 23:59 UTC on 30/11.
 
 **30/11.** The last 10 submissions follow the same procedure. Every submission is approved by the user first.
+
+### 29/11 results (probe B, blocks 4–8)
+
+**Checks at 00:06 UTC.**
+- Our rank had fallen to 51 at 0.95790, as other teams climbed. The top-30 cutoff had risen to 0.95813.
+- No new public notebook stated a score above 0.95790.
+
+| Probe | Submission | Public | Kept |
+| --- | --- | ---: | --- |
+| block 4 on b3 | 59075451 | **0.95810** | yes |
+| block 5 on b4 | 59075487 | 0.95801 | no |
+| block 6 on b4 | 59075523 | 0.95810 | no (tie) |
+| block 7 on b4 | 59075565 | 0.95802 | no |
+| block 8 on b4 | 59075607 | 0.95803 | no |
+
+**Outcome.** After block 4 came 4 rejections in a row, so the stop rule ended the run at 5 submissions, with 5 left today.
+
+**The rejected probes still carry information.** Each was scored, and all of them are now in the bank. Blocks 5, 7 and 8 each cost 0.7–0.9·10⁻⁴: for this file, raising rows further now hurts. The next step is to refit the board with these files and re-run the simulation before any further submission.

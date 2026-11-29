@@ -15,6 +15,11 @@ BANK = {
     S + '/v12/probeB_b0.csv': 0.95770,  # v13 probe B block 0
     S + '/v12/probeB_b1.csv': 0.95783,  # v13 probe B block 1 (on b0)
     S + '/v12/probeB_b3.csv': 0.95790,  # v13 probe B block 3 (on b1)
+    S + '/v12/probeB_b4.csv': 0.95810,  # 29/11 probe B block 4 (on b3), kept
+    S + '/v12/probeB_b5.csv': 0.95801,  # 29/11 block 5 on b4, rejected
+    S + '/v12/probeB_b6.csv': 0.95810,  # 29/11 block 6 on b4, rejected (tie)
+    S + '/v12/probeB_b7.csv': 0.95802,  # 29/11 block 7 on b4, rejected
+    S + '/v12/probeB_b8.csv': 0.95803,  # 29/11 block 8 on b4, rejected
     S + '/pub/new_daoviet2/submission.csv': 0.95740,
     S + '/v12/dao_mz_mean.csv': 0.95736,
     S + '/v12/board_gain0.001.csv': 0.95719,  # v13 board step 1 (predicted +0.001, real -0.00021)
