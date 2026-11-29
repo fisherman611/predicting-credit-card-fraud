@@ -23,6 +23,8 @@ BANK = {
     S + '/v12/flipH_f5.csv': 0.95815,  # 29/11 flip: block 5 lowered on b4
     S + '/v12/flipH_f7.csv': 0.95819,  # 29/11 flip: block 7 lowered on f5
     S + '/v12/flipH_f8.csv': 0.95823,  # 29/11 flip: block 8 lowered on f7
+    S + '/v12/flipH_f2.csv': 0.95829,  # 29/11 flip: block 2 lowered on f8
+    S + '/v12/probeB_b9.csv': 0.95821,  # 29/11 block 9 raised on f2, rejected
     S + '/pub/new_daoviet2/submission.csv': 0.95740,
     S + '/v12/dao_mz_mean.csv': 0.95736,
     S + '/v12/board_gain0.001.csv': 0.95719,  # v13 board step 1 (predicted +0.001, real -0.00021)

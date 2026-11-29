@@ -1028,3 +1028,13 @@ Both finals must be chosen by hand on Kaggle before 23:59 UTC on 30/11.
 - **Gain:** all three flips raised public, +1.3·10⁻⁴ in 3 submissions.
 - **Symmetry:** the gain from lowering a block was about half of what raising it had cost, which is consistent with a curved, roughly symmetric response.
 - **Remaining:** 2 submissions are left today, unused by the user's choice.
+
+**29/11 evening.** Two more submissions, each built on the best file before it:
+
+| Probe | Submission | Public | Kept |
+| --- | --- | ---: | --- |
+| block 2 lowered on f8 (raising it on 28/11 had cost 1.1·10⁻⁴) | 59101997 | **0.95829** | yes |
+| block 9 raised on f2 | 59102013 | 0.95821 | no |
+
+- **Raise and lower record:** raises have now been kept 1 time in the last 6, while lowers have been kept 4 times out of 4.
+- **Block 9:** raising it cost 0.8·10⁻⁴, so block 9 is the first lower to try on 30/11.
