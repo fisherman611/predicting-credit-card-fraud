@@ -1016,3 +1016,15 @@ Both finals must be chosen by hand on Kaggle before 23:59 UTC on 30/11.
 - **Public:** H matches B or is slightly ahead. The paired difference is −0.1 at 4 submissions, +0.2–0.3 at 14 and −0.05 to +0.7 at 24, all ×10⁻⁴.
 - **Private:** slightly better than B, by +0.1–0.2·10⁻⁴.
 - **Prepared:** flip files for blocks 5, 7 and 8 lowered on b4 (`f5/f7/f8.csv`). They have not been submitted yet.
+
+**Flips on the real board, 29/11.** Each flip lowers a block by 0.5 and is built on the best file before it:
+
+| Probe | Submission | Public | Kept |
+| --- | --- | ---: | --- |
+| block 5 lowered on b4 | 59083749 | 0.95815 | yes |
+| block 7 lowered on f5 | 59083769 | 0.95819 | yes |
+| block 8 lowered on f7 | 59083788 | **0.95823** | yes |
+
+- **Gain:** all three flips raised public, +1.3·10⁻⁴ in 3 submissions.
+- **Symmetry:** the gain from lowering a block was about half of what raising it had cost, which is consistent with a curved, roughly symmetric response.
+- **Remaining:** 2 submissions are left today, unused by the user's choice.
