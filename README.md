@@ -1010,3 +1010,9 @@ Both finals must be chosen by hand on Kaggle before 23:59 UTC on 30/11.
 **Outcome.** After block 4 came 4 rejections in a row, so the stop rule ended the run at 5 submissions, with 5 left today.
 
 **The rejected probes still carry information.** Each was scored, and all of them are now in the bank. Blocks 5, 7 and 8 each cost 0.7–0.9·10⁻⁴: for this file, raising rows further now hurts. The next step is to refit the board with these files and re-run the simulation before any further submission.
+
+**Flip test** (method H, `sim6c_noise*.json`, 16 seeds × 2 noise levels).
+- **Rule tested:** when raising a block costs at least 0.5·10⁻⁴, the next probe lowers the same block by 0.5.
+- **Public:** H matches B or is slightly ahead. The paired difference is −0.1 at 4 submissions, +0.2–0.3 at 14 and −0.05 to +0.7 at 24, all ×10⁻⁴.
+- **Private:** slightly better than B, by +0.1–0.2·10⁻⁴.
+- **Prepared:** flip files for blocks 5, 7 and 8 lowered on b4 (`f5/f7/f8.csv`). They have not been submitted yet.

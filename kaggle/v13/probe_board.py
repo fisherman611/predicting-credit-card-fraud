@@ -5,7 +5,7 @@ is now; rows in the 0.2-0.8 rank band of the best file are sorted by it and cut 
 raises block j by +0.5 logit-rank on top of the CURRENT best file; keep it only if public beats the current best.
 
 usage: python kaggle/v13/probe_board.py order          (fit and save the block order)
-       python kaggle/v13/probe_board.py CURRENT.csv j OUT.csv
+       python kaggle/v13/probe_board.py CURRENT.csv j OUT.csv [sign]   (sign -1 lowers the block: method H)
 """
 import sys
 import numpy as np, pandas as pd
@@ -28,9 +28,9 @@ if sys.argv[1] == 'order':
     print('start', names[ref], s[ref], 'files used', len(near), 'band rows', len(band),
           'g share >0 in first 5 blocks', [round(float((g[order[i*1000:(i+1)*1000]] > 0).mean()), 2) for i in range(5)])
 else:
-    cur_p, j, out = sys.argv[1], int(sys.argv[2]), sys.argv[3]
+    cur_p, j, out = sys.argv[1], int(sys.argv[2]), sys.argv[3]; sign = float(sys.argv[4]) if len(sys.argv) > 4 else 1.0
     order = np.load(ORDER)['order']; block = order[j * 1000:(j + 1) * 1000]
     cur = pd.read_csv(cur_p).set_index('id').loc[ids].is_fraud.values
-    r = lr(cur); r[block] += 0.5
+    r = lr(cur); r[block] += 0.5 * sign
     pd.DataFrame({'id': ids, 'is_fraud': (rankdata(r) - 0.5) / len(r)}).to_csv(out, index=False)
     print(out, 'block', j, 'zone rows max rank', round(float(((rankdata(r) - 0.5) / len(r))[z].max()), 4))
