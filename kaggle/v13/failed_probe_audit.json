@@ -1,0 +1,61 @@
+{
+  "rows": 299984,
+  "selected_rows": 1000,
+  "eligible_rows": 173119,
+  "rank_percentile_q05_median_q95": [
+    0.26162678676196066,
+    0.48034895194410365,
+    0.6440271814496773
+  ],
+  "selected_rank_movement_q05_median_q95": [
+    30952.05,
+    33383.5,
+    36926.0
+  ],
+  "nonselected_rows_with_rank_change": 198269,
+  "features": {
+    "cvv_retry_count": {
+      "selected": 0.056,
+      "eligible": 0.04897209433973163
+    },
+    "is_new_merchant": {
+      "selected": 0.17,
+      "eligible": 0.12485631270975456
+    },
+    "is_foreign_transaction": {
+      "selected": 0.01,
+      "eligible": 0.009842940405154836
+    },
+    "used_vpn": {
+      "selected": 0.016,
+      "eligible": 0.024849958698929638
+    },
+    "ip_country_mismatch": {
+      "selected": 0.008,
+      "eligible": 0.00728978332823087
+    },
+    "merchant_risk_score": {
+      "selected": 35.2,
+      "eligible": 35.237101646844074
+    },
+    "velocity_score": {
+      "selected": 18.7126,
+      "eligible": 19.661562335734377
+    },
+    "amount_usd": {
+      "selected": 102.4636,
+      "eligible": 78.82019639669822
+    }
+  },
+  "forecast_delta": 3.892181265078839e-06,
+  "observed_public_delta": -3e-05,
+  "historical_chronological_rmse": 8.44104705847895e-05,
+  "historical_sign_correct": 10,
+  "historical_nonzero_count": 13,
+  "limitations": [
+    "No test labels or public/private membership are available.",
+    "Public scores are rounded to five decimals.",
+    "Historical probes share files and blocks, and are not independent.",
+    "Group features are descriptive; they do not establish why public AUC changed."
+  ]
+}
