@@ -1,0 +1,19 @@
+{
+  "rows": 299984,
+  "reversed_groups": [
+    3,
+    4,
+    5
+  ],
+  "reversed_rows": 3000,
+  "delta_logit_rank": -0.5,
+  "output_sha256": "867b360b99c16faeaaa464f1b1c587ed2a20c6a925d9a349c95f8f91764608da",
+  "median_rank_shift": 80.0,
+  "p95_rank_shift": 954.0,
+  "top5_new_rows": 0,
+  "limitations": [
+    "The three failed positive probes used the 0.95842 base; the combined inverse on the 0.5 pairwise base was not measured.",
+    "Public scores are rounded, affected by repeated selection, and do not predict private performance.",
+    "There is no matched OOF or untouched validation for this candidate."
+  ]
+}
