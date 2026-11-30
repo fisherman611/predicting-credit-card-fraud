@@ -1076,3 +1076,5 @@ With user approval, submission **59164896** tested the fourth refit group at +0.
 ### 30/11: fifth refit group prepared
 
 `refit_last_day.py --offset 4` prepares +0.5 on the next 1,000 rows in the same 20-file ordering, using submission 59163221 (0.95842) as the base. None of these rows overlaps the four previously tested refit groups. Candidate SHA-256 `3661accf5f18ea56321d29444e6861d8ca510c3bbe77bc0e32492b0561cf5c71`; the fixed old model forecasts +0.00000283 versus historical correlated-probe RMSE 0.0000844. This is an exploratory public probe with unknown private effect; the candidate has not been submitted, and requires user approval.
+
+With user approval, submission **59165235** raised the fifth refit group on 0.95842 and scored **0.95840**, down 0.00002; the previous best **59163221 / 0.95842** remains unchanged. At the time checked the account was rank 34/3,719, rank 30 was 0.95868 and Kaggle showed three daily submissions left. Additional submissions require user approval, and private performance remains unknown.
