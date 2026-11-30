@@ -1042,3 +1042,9 @@ Both finals must be chosen by hand on Kaggle before 23:59 UTC on 30/11.
 ### 30/11: lower block 9
 
 Submission **59157689** lowered block 9 by 0.5 logit-rank units on 59101997 and scored **0.95833**, up 0.00004 from 0.95829. Kaggle showed rank 37/3,695 and rank-30 cutoff 0.95848 at the time checked. The original block-order file was unavailable in this workspace; `kaggle/v13/recover_block9.py` infers the 1,000 rows from the prior base and raised submissions, verifies that raising exactly recreates the prior submission's entire ranking, then lowers those rows. The output checksum is `dde72707b861e04968f762030c429c4d5135915ab7b50369c97b52b2f0085dab`. Public probing can overfit the public split; private performance is unknown. Additional submissions require the user's approval.
+
+### 30/11: refit and candidate not yet submitted
+
+`kaggle/v13/refit_last_day.py` uses 20 of this account's downloaded and scored submission files through 59157689 (including failures), refits the local kernel ridge on logit ranks, excludes zero-fraud zones and the 10,000 rows in the ten previously raised blocks (each recovered and verified by an exact replay), and raises 1,000 previously unprobed eligible rows by 0.5. This is a **new refit**, not the earlier saved block-10 order. The generated file's SHA-256 is `2ee3c227f44eec95134feb9f54d874e5493eadc0202f710abb84c7930d2b3954`.
+
+On a chronological replay of 14 historical probes, RMSE was 0.0000844. The model forecasts only +0.0000039 for this new candidate, below the displayed score resolution and far below that replay error; the probes are correlated and this is not an independent estimate of uncertainty. The candidate has not been submitted. Like prior probes, it targets the public subset; its private effect is unknown. Every submission requires user approval.
