@@ -1,0 +1,17 @@
+{
+  "rows": 299984,
+  "weight": 0.5,
+  "clip_quantile": 0.985,
+  "clip_cap": 0.03784918813232246,
+  "zones": 16730,
+  "output_sha256": "a15e1aae5fe17edd548ba6906e4ab31863a62b9d2c41e13b344d6d3d0136f088",
+  "spearman_vs_base": 0.9999999429448628,
+  "median_rank_shift": 2.0,
+  "p95_rank_shift": 58.0,
+  "top5_new_rows": 33,
+  "limitations": [
+    "The complete blend against 0.95842 has no matching OOF or untouched holdout.",
+    "The public reference and pairwise output were selected through public leaderboard feedback.",
+    "The source holdout improvement belongs to its own stack, not this blend."
+  ]
+}

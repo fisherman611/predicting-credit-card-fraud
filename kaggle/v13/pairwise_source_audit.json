@@ -1,0 +1,16 @@
+{
+  "rows": 139992,
+  "frauds": 2338,
+  "base_auc": 0.9557108745258734,
+  "pairwise_auc": 0.9557815411604079,
+  "delta": 7.066663453447752e-05,
+  "bootstrap_95_fixed_predictions": [
+    -1.994810683283998e-06,
+    0.00013811197606903856
+  ],
+  "limits": [
+    "This held-out comparison is for the upstream stack, not the 0.95842 submission.",
+    "The source fits the level-2 model and pairwise weights without these rows; upstream fixed OOF base models may have shared training rows.",
+    "Fixed-prediction bootstrap excludes uncertainty from training and model selection."
+  ]
+}
