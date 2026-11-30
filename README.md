@@ -1070,3 +1070,5 @@ With user approval, submission **59163844** raised the third 1,000-row refit gro
 ### 30/11: fourth refit group prepared, not submitted
 
 `refit_last_day.py --offset 3` prepares the next 1,000 rows from the same 20-file gradient ordering, raised by +0.5 on submission 59163221 (0.95842). Its SHA-256 is `32412bdc20dd155d2f3e20c00204e1cc56810b6682a11d7c0359d05eb12e2cec`. The 1,000 altered rows do not overlap the three earlier refit groups. The original model forecasts +0.00000284; chronological historical RMSE over related probes was 0.0000844. The forecast is too small to be reliable, and the private effect is unknown. This candidate has not been submitted and requires user approval; the earlier four-submission limit has been exhausted.
+
+With user approval, submission **59164896** tested the fourth refit group at +0.5 on the 0.95842 base and scored **0.95840**, down 0.00002; submission **59163221** remains the best public result. At the time checked the account was rank 34/3,718, rank 30 was 0.95867, and Kaggle showed four daily submissions left. Further submissions require user approval; the public-selected probe's private impact remains unknown.
